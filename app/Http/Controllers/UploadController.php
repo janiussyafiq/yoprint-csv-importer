@@ -47,4 +47,16 @@ class UploadController extends Controller
             ->route('uploads.index')
             ->with('sucess', 'File uploaded successfully! Processing in background...');
     }
+
+    /**
+     * Return uploads as JSON for polling
+     */
+    public function apiIndex()
+    {
+        $uploads = FileUpload::latest()->get();
+
+        return response()->json([
+            'data' => $uploads
+        ]);
+    }
 }

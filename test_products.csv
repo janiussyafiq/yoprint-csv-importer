@@ -1,0 +1,6 @@
+UNIQUE_KEY,PRODUCT_TITLE,PRODUCT_DESCRIPTION,STYLE#,SANMAR_MAINFRAME_COLOR,SIZE,COLOR_NAME,PIECE_PRICE
+PROD001,Classic T-Shirt,Comfortable cotton tee,TS100,White,M,White,12.99
+PROD002,Premium Polo,Premium quality polo shirt,PL200,Navy,L,Navy Blue,24.99
+PROD003,Casual Hoodie,Cozy fleece hoodie,HD300,Gray,XL,Heather Gray,34.99
+PROD004,Classic T-Shirt,Comfortable cotton tee,TS100,Black,S,Black,12.99
+PROD005,Sport Jersey,Breathable athletic jersey,SJ400,Red,M,Cardinal Red,29.99

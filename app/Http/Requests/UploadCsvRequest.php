@@ -26,7 +26,7 @@ class UploadCsvRequest extends FormRequest
                 'required',
                 'file',
                 'mimes:csv,txt', // Accept .csv and .txt files
-                'max:10240', // Max size 10MB
+                'max:51200', // Max size 50MB
             ],
         ];
     }
