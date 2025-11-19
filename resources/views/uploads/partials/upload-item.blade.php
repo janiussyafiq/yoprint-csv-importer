@@ -35,8 +35,10 @@
                     </button>
                     @endif
                 </div>
-                <p class="text-xs text-gray-500 mt-1">
-                    {{ $upload->created_at->diffForHumans() }}
+                <p class="text-xs text-gray-500 mt-1" data-timestamp>
+                    <span class="font-medium">{{ $upload->created_at->format('M d, Y \a\t g:i A') }} (MYT)</span>
+                    <span class="text-gray-400">•</span>
+                    <span>{{ $upload->created_at->diffForHumans() }}</span>
                 </p>
             </div>
         </div>

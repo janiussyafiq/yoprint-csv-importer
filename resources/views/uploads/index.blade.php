@@ -168,6 +168,16 @@
             progressBar.style.width = percentage + '%';
         }
 
+        // Update timestamp (human-readable part)
+        const timestamp = element.querySelector('[data-timestamp]');
+        if (timestamp && upload.created_at_human) {
+            // Update only the relative time part (keep the date intact)
+            const spans = timestamp.querySelectorAll('span');
+            if (spans.length >= 3) {
+                spans[2].textContent = upload.created_at_human;
+            }
+        }
+
         // Update spinner visibility
         const spinner = element.querySelector('[data-spinner]');
         if (spinner) {

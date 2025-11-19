@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Http\Requests\UploadCsvRequest;
+use App\Http\Resources\FileUploadResource;
 use App\Jobs\ProcessCsvImport;
 use App\Models\FileUpload;
 use Illuminate\Http\Request;
@@ -45,7 +46,7 @@ class UploadController extends Controller
 
         return redirect()
             ->route('uploads.index')
-            ->with('sucess', 'File uploaded successfully! Processing in background...');
+            ->with('success', 'File uploaded successfully! Processing in background...');
     }
 
     /**
@@ -55,8 +56,6 @@ class UploadController extends Controller
     {
         $uploads = FileUpload::latest()->get();
 
-        return response()->json([
-            'data' => $uploads
-        ]);
+        return FileUploadResource::collection($uploads);
     }
 }
